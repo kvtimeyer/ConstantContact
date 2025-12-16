@@ -1,0 +1,21 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="ConsoleApp1.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="CRM_URIs" Type="System.Collections.Specialized.StringCollection" Scope="User">
+      <Value Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;ArrayOfString xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"&gt;
+  &lt;string&gt;https://prod-108.westus.logic.azure.com:443/workflows/cd5e88353b1749ff9e06481ba30703ed/triggers/manual/paths/invoke?api-version=2016-06-01&amp;amp;sp=%2Ftriggers%2Fmanual%2Frun&amp;amp;sv=1.0&amp;amp;sig=dQC_CW6GSD8HH7kj0JPyMCjIlrhYIbnFcX_kjpN3aI0&lt;/string&gt;
+&lt;/ArrayOfString&gt;</Value>
+    </Setting>
+    <Setting Name="CSVPath" Type="System.String" Scope="User">
+      <Value Profile="(Default)">C:\Users\TiMeyer\OneDrive - Insurance Holdings\Desktop\MS20250722.csv</Value>
+    </Setting>
+    <Setting Name="SelectUri" Type="System.String" Scope="User">
+      <Value Profile="(Default)">http://svr26selmid01p:8080</Value>
+    </Setting>
+    <Setting Name="LogFolder" Type="System.String" Scope="User">
+      <Value Profile="(Default)">C:\Users\TiMeyer\OneDrive - Insurance Holdings\Desktop</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
